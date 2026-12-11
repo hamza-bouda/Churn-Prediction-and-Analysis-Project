@@ -1,3 +1,7 @@
+> 🔀 **Fork** du projet [Churn-Prediction-and-Analysis-Project](https://github.com/abrahamkoloboe27/Churn-Prediction-and-Analysis-Project) de **S. Abraham Z. KOLOBOE** (auteur original, voir la section [Auteur](#-auteur)).
+> Ce fork est utilisé par **Hamza BOUDA** pour étudier et exécuter le projet (analyse de churn, modèle de régression logistique, application Streamlit).
+> Contact du fork : [hamza.bouda@outlook.com](mailto:hamza.bouda@outlook.com) · [LinkedIn](https://linkedin.com/in/hamza-bouda) · [GitHub](https://github.com/hamza-bouda)
+
 # **📊 Prédiction du Churn Client**
 
 Bienvenue dans l'application de prédiction du churn client ! Ce projet utilise des techniques de data science et de machine learning pour analyser les données clients et prédire les risques de churn (désabonnement). L'objectif est de fournir une analyse approfondie pour identifier les clients à risque et permettre aux entreprises de mettre en place des stratégies de rétention efficaces.

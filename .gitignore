@@ -1,2 +1,5 @@
 /prevision-ventes
 src/pages/Test.py
+
+env/
+__pycache__/
